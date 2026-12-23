@@ -30,6 +30,10 @@ not the name before it.
 
 ## Update metadata
 
+**The current metadata expired on 12 December 2026, so the app's update check
+reports an error.** Until it is renewed, look for new versions on the
+[releases page](https://github.com/umbra-nexus/sigil-releases/releases).
+
 The app checks for updates only when you ask it to, in Settings. It downloads
 `sigil-update.json` from the `updates-beta` release and verifies an Ed25519
 signature against the public key built into the app:
